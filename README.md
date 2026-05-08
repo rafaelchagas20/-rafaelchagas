@@ -24,9 +24,7 @@ Full-stack developer based in Brazil, building solutions that help small busines
 
 ## Contact
 
-- Email: rafaelchagasm20@gmail.com (ou o seu)
-- LinkedIn: linkedin.com/in/rafaelchagas (em breve)
-- Portfolio: em breve
+- Email: rafaelchagasm20@gmail.com
 
 ---
 
